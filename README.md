@@ -1,10 +1,12 @@
 # Clear Scanner — Document Scanning & PDF Management System
+<img width="1911" height="993" alt="image" src="https://github.com/user-attachments/assets/bc4cc37c-1248-402b-8067-81360ac96536" />
 
 **Clear Scanner** is a self-hosted, single-user web-based document scanning, image enhancement, OCR, and PDF management application built with **PHP 8+**, **SQLite (PDO)**, **Vanilla JavaScript**, **HTML5 Canvas**, and **Bootstrap 5**.
 
 ---
 
 ## Features
+<img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/baf74c33-bf4b-4d7b-986d-3c031c4c7f43" />
 
 - **Live Camera Document Scanner (`navigator.mediaDevices.getUserMedia`)**
   - Real-time document boundary detection overlay.
@@ -13,7 +15,9 @@
 - **Automatic Edge Detection & Manual Perspective Crop**
   - Automatic 4-corner detection using OpenCV.js (when loaded) or the built-in JavaScript Sobel gradient & homography engine.
   - Interactive draggable 4-corner handles, **Auto Detect**, **Reset**, **Rotate Left/Right**, and **Apply Crop**.
-- **Image Enhancement Filters & Batch Editing**
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/c508e246-d01f-4dbf-a233-e75e2d689195" />
+
+-  **Image Enhancement Filters & Batch Editing**
   - Six image enhancement modes: **Original**, **Photo**, **Document**, **Clear**, **Color**, and **Black & White**.
   - **Apply All** filter batching across all pages in a scanning/import session.
 - **Document & Nested Folder Organization**
@@ -21,12 +25,15 @@
   - Grid and List view modes, sorting (**Recent**, **Date Created**, **Name (A-Z)**, **Most Pages**), and multi-select batch **Move**, **Merge**, and **Delete**.
 - **Multi-Page Document Viewer**
   - Drag-and-drop page reordering, full-resolution page preview, individual page re-editing, page deletion, page extraction into a new document, and page splitting into a separate PDF.
+    -<img width="1917" height="1053" alt="image" src="https://github.com/user-attachments/assets/b98aed43-6401-4fad-9989-d11128818133" />
 - **Image & PDF Import / Export / Merge**
   - Import JPG, PNG, WebP, and multi-page PDF files into the normal crop/filter workflow.
   - Export multi-page PDFs (**A4**, **Letter**, **Legal**) with live PDF preview, download, print, Web Share API, and `mailto:` email workflow.
   - Export individual or selected pages as JPGs and merge multiple documents into a single PDF.
 - **Local OCR Text Recognition**
   - Local browser OCR (`eng`) via Tesseract.js with SQLite persistence (`document_ocr`) and full-text search across document titles and recognized OCR text.
+    <img width="1917" height="1066" alt="image" src="https://github.com/user-attachments/assets/489ab76f-cdb3-4899-9381-f7cbbcb21973" />
+
 - **Full ZIP Backup & Restore**
   - Exports a complete ZIP backup (`manifest.json`, `database.json`, and `files/{originals,pages,thumbs}`) and supports **Merge** or **Replace** restoration (up to 200 MB) with Zip-Slip path validation.
 
